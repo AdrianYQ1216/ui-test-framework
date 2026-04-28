@@ -1,0 +1,8 @@
+base_url: "https://www.baidu.com/"
+timeout: 5000
+retry: 2
+
+accounts:
+  default_user:
+    username: "BTEST001"
+    password: "Test1234"

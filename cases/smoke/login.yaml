@@ -1,0 +1,24 @@
+name: 登录流程
+
+variables:
+  user: ${accounts.default_user.username}
+  password: ${accounts.default_user.password}
+
+steps:
+  - action: open
+    url:
+
+  - action: input
+    locator: "#username"
+    value: ${user}
+
+  - action: input
+    locator: "#password"
+    value: ${password}
+
+  - action: click
+    locator: "#login-btn"
+
+  - action: assert_text
+    locator: ".welcome"
+    expect: "欢迎"
